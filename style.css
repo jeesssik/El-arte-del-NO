@@ -9,7 +9,7 @@ body {
 	color: #ecebff;
 	background:
 		radial-gradient(circle at 10% 15%, #2c205e 0, transparent 32%),
-		radial-gradient(circle at 85% 20%, #1e2f66 0, transparent 28%),
+		radial-gradient(circle at 85% 20%, #fffb00 0, transparent 28%),
 		linear-gradient(140deg, #090b1d 0%, #111733 40%, #0b1024 100%);
 	background-size: 150% 150%, 150% 150%, 180% 180%;
 	animation: auroraFlow 22s ease-in-out infinite;
@@ -36,7 +36,7 @@ body::before {
 	height: 320px;
 	left: -80px;
 	top: 8%;
-	background: radial-gradient(circle, rgba(109, 125, 255, 0.55) 0%, rgba(109, 125, 255, 0) 70%);
+	background: radial-gradient(circle, rgba(241, 238, 36, 0.55) 0%, rgba(109, 125, 255, 0) 70%);
 	animation: driftOne 16s ease-in-out infinite;
 }
 
@@ -45,7 +45,7 @@ body::after {
 	height: 360px;
 	right: -110px;
 	bottom: 6%;
-	background: radial-gradient(circle, rgba(111, 235, 255, 0.42) 0%, rgba(111, 235, 255, 0) 70%);
+	background: radial-gradient(circle, rgba(0, 0, 0, 0.42) 0%, rgba(111, 235, 255, 0) 70%);
 	animation: driftTwo 18s ease-in-out infinite;
 }
 
