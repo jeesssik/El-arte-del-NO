@@ -10,7 +10,7 @@ body {
 	background:
 		radial-gradient(circle at 10% 15%, #d91010 0, transparent 32%),
 		radial-gradient(circle at 85% 20%, #14cc80 0, transparent 28%),
-		linear-gradient(140deg, #090b1d 0%, #111733 40%, #0b1024 100%);
+		linear-gradient(140deg, #152bf1 0%, #6c83e8 40%, #04124c 100%);
 	background-size: 150% 150%, 150% 150%, 180% 180%;
 	animation: auroraFlow 22s ease-in-out infinite;
 	display: grid;
